@@ -35,12 +35,7 @@ module.exports = (UserCodeProblemsView = (function () {
       // The rest are the args for the function
 
       const lastMonth = new Date()
-      if (lastMonth.getMonth() === 1) {
-        lastMonth.setMonth(12)
-        lastMonth.setYear(lastMonth.getYear() - 1)
-      } else {
-        lastMonth.setMonth(lastMonth.getMonth() - 1)
-      }
+      lastMonth.setMonth(lastMonth.getMonth() - 1)
 
       let conditions = [
         ['limit', 300],
